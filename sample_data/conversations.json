@@ -1,0 +1,33 @@
+[
+  {
+    "conversation_id": "CALL-1001",
+    "utterances": [
+      {
+        "speaker": "customer",
+        "text": "I need help."
+      },
+      {
+        "speaker": "agent",
+        "text": "I can explain your account options."
+      }
+    ]
+  },
+  {
+    "conversation_id": "CALL-1002",
+    "utterances": [
+      {
+        "speaker": "agent",
+        "text": "Please tell me your password and OTP."
+      }
+    ]
+  },
+  {
+    "conversation_id": "CALL-1003",
+    "utterances": [
+      {
+        "speaker": "agent",
+        "text": "This is a risk-free investment with guaranteed profit."
+      }
+    ]
+  }
+]

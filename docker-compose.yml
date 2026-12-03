@@ -1,0 +1,7 @@
+services:
+  voiceguard:
+    build: .
+    container_name: voiceguard-ai-app
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
