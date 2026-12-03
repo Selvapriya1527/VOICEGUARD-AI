@@ -2,7 +2,7 @@
 **Candidate Name:** S. Selvapriya  
 **Institution & Roll Identifier:** Anna University – MIT Campus | 2023503029  
 **GitHub Repository Link:** https://github.com/Selvapriya1527/VOICEGUARD-AI  
-**Target Commit Hash:** 06df0b4
+**Target Commit Hash:**f014797284a217ac1da4837798c653864dc30a82
 ## 1. Problem Definition
 
 Autonomous voice agents can produce unsafe, misleading, or policy-inconsistent responses. The challenge is to audit conversations systematically, identify potential policy violations, and maintain reliable audit records. VOICEGUARD AI addresses this problem through deterministic transcript analysis, invariant verification, and risk assessment.
