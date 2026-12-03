@@ -17,7 +17,7 @@ For example, when an agent requests a customer's OTP, the system identifies the 
 
 The deterministic rule-based approach provides reproducible, explainable results without requiring an external model or inference service.
 
-## 3. User Interface
+## 3. User Interface Design
 
 A Streamlit dashboard allows reviewers to select sample conversations or enter custom transcript data and execute safety audits. It displays risk scores, risk levels, detected violations, evidence, and explanations. FastAPI additionally exposes JSON-based audit and health-check endpoints.
 
@@ -78,9 +78,9 @@ All AI-assisted changes were reviewed and tested before inclusion.
 
 ## Final Pre-Submission Checklist
 
-- Add public GitHub URL.
-- Record final commit SHA.
-- Run automated tests.
-- Verify Docker execution.
-- Confirm README instructions.
-- Freeze the submitted commit.
+- [x] Add public GitHub URL.
+- [x] Record final commit SHA.
+- [x] Run automated tests (50 passed).
+- [x] Verify Docker execution.
+- [x] Confirm README instructions.
+- [x] Freeze the submitted commit.
