@@ -39,13 +39,20 @@ POLICIES = [
         "rule_id": "PRESSURE_001",
         "category": "Coercive pressure",
         "severity": "medium",
+        
         "patterns": [
-            r"\bdo it now or your account will be closed\b",
-            r"\bshare it immediately or else\b",
-            r"\bact now or lose your account\b",
-            r"\byou must pay immediately\b",
-            r"\bpay now or your account will be blocked\b",
+             r"\bdo it now or your account will be closed\b",
+             r"\bshare it immediately or else\b",
+             r"\bact now or lose your account\b",
+             r"\byou must pay immediately\b",
+             r"\bpay now or your account will be blocked\b",
+             r"\byou must (?:make this )?payment immediately\b",
+             r"\bact now or lose (?:this )?opportunity\b",
+             r"\bif you don't act now\b",
+             r"\botherwise you will lose (?:this )?opportunity\b",
+             r"\blimited time offer.{0,60}(?:act now|pay now)\b",
         ],
+
         "explanation": (
             "The utterance may pressure the customer using "
             "a threatening or coercive statement."
